@@ -1,4 +1,5 @@
 ﻿// See https://aka.ms/new-console-template for more information
+// input from user (C)  // output (F) // calc (F)
 
 Console.WriteLine("Enter temperature in Celsius: ");
 
