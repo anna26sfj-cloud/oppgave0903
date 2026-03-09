@@ -1,0 +1,14 @@
+C:\Users\annas\Desktop\oppgave0903\bin\Debug\net10.0\oppgave0903.exe
+C:\Users\annas\Desktop\oppgave0903\bin\Debug\net10.0\oppgave0903.deps.json
+C:\Users\annas\Desktop\oppgave0903\bin\Debug\net10.0\oppgave0903.runtimeconfig.json
+C:\Users\annas\Desktop\oppgave0903\bin\Debug\net10.0\oppgave0903.dll
+C:\Users\annas\Desktop\oppgave0903\bin\Debug\net10.0\oppgave0903.pdb
+C:\Users\annas\Desktop\oppgave0903\obj\Debug\net10.0\oppgave0903.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\annas\Desktop\oppgave0903\obj\Debug\net10.0\oppgave0903.AssemblyInfoInputs.cache
+C:\Users\annas\Desktop\oppgave0903\obj\Debug\net10.0\oppgave0903.AssemblyInfo.cs
+C:\Users\annas\Desktop\oppgave0903\obj\Debug\net10.0\oppgave0903.csproj.CoreCompileInputs.cache
+C:\Users\annas\Desktop\oppgave0903\obj\Debug\net10.0\oppgave0903.dll
+C:\Users\annas\Desktop\oppgave0903\obj\Debug\net10.0\refint\oppgave0903.dll
+C:\Users\annas\Desktop\oppgave0903\obj\Debug\net10.0\oppgave0903.pdb
+C:\Users\annas\Desktop\oppgave0903\obj\Debug\net10.0\oppgave0903.genruntimeconfig.cache
+C:\Users\annas\Desktop\oppgave0903\obj\Debug\net10.0\ref\oppgave0903.dll
